@@ -2,6 +2,11 @@
 
 StudioSpace is a full-stack workspace booking platform designed to connect visionary creators (photographers, filmmakers, podcasters) with local studio hosts. This repository contains the Next.js frontend, featuring a responsive, dual-sided marketplace interface that caters to both guests making reservations and hosts managing their creative real estate.
 
+## Live URLs
+
+- **Live Web App:** https://studio-space-rose.vercel.app/
+
+
 ## 🚀 Detailed Features
 
 ### Creator Experience (Guests)
